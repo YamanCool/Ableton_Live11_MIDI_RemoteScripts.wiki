@@ -45,7 +45,7 @@
 
 ### General changes
 
-* Deleted 'TimeDisplay.py' because of new Time mode for Display
+* 'TimeDisplay.py' deleted because of new Time mode for Display
 * Shift, Ctrl, Option, Alt simplified: only Shift and Ctrl necessary
 
 ### Changes in 'ChannelStrip.py'
