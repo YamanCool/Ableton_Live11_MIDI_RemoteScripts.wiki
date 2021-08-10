@@ -67,7 +67,7 @@
 * New switch for Metronome: 'SID_FUNC_METRONOME' in 'software_controls_switch_ids'
 * New switches for Loop Start and Loop End: 'SID_MARKER_LOOP_START' and 'SID_MARKER_LOOP_END' in 'marker_control_switch_ids'
 * List 'channel_strip_control_switch_ids' corrected
-* 'g7_seg_led_conv_table' deleted
+* 'g7_seg_led_conv_table' deleted because of new Time mode for display
 * 'NUM_CHARS_PER_DISPLAY_LINE' deleted
 * SID values >= 120 are new values for Master switch functions
 
