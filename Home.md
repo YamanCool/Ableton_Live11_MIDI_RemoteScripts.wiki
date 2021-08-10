@@ -38,6 +38,9 @@
 * Def 'toggle_follow' deleted
 
 
+***
+
+
 ## Modified MackieControl Scripts for iCon Platform M+/Platform D2:
 
 ### General changes
@@ -94,7 +97,7 @@
 
 * New switches: 'SID_MARKER_LOOP_START' and 'SID_MARKER_LOOP_END'
 * Set Song tempo with Master switch added
-* Zoom LED blinking function added
+* Zoom LED blinking function added (Platform M+ doesn't supports blinking)
 * Def 'update_follow_song_button_led' deleted
 * Def 'toggle_follow' deleted
 
