@@ -2,4 +2,4 @@
 
 ## Modified MackieControl Scripts
 
-## Modified and optimized MackieControl Scripts for iCon Platform M+/Platform D2
+### Modified and extended MackieControl Scripts for iCon Platform M+/Platform D2
